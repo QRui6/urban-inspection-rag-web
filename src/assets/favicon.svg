@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 背景圆形 -->
+  <circle cx="16" cy="16" r="15" fill="#ffffff" stroke="#e0e0e0" stroke-width="0.5" />
+  
+  <!-- 建筑轮廓 (简化版) -->
+  <path d="M7 24 L7 12 L13 9 L13 13 L19 13 L19 9 L25 12 L25 24 Z" fill="#f0f8ff" stroke="#2c82c9" stroke-width="1" />
+  
+  <!-- 安全帽 (简化版) -->
+  <path d="M16 8 C20 8 22 10 22 12 L10 12 C10 10 12 8 16 8 Z" fill="#ff9800" />
+  
+  <!-- 检查标记 (简化版) -->
+  <path d="M15 18 L17 20 L21 15" stroke="#4caf50" stroke-width="1.5" fill="none" />
+</svg> 
